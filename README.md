@@ -1,2 +1,23 @@
-# Customer-chunk-problem
-Customer Churn Prediction project using Machine Learning to identify customers likely to leave a service. Built an end-to-end ML pipeline with data preprocessing, feature encoding, Random Forest model training, evaluation, and churn prediction for real-world business use cases.
+
+# Customer Churn Prediction – Machine Learning Project
+
+This project predicts customer churn using Logistic Regression.
+
+## 📁 Files Included
+- `customer_churn_dataset.csv` – Dataset.
+- `model.py` – ML training + evaluation script.
+- `requirements.txt` – Dependencies.
+- `README.md` – Documentation.
+
+## ▶️ How to Run
+```
+pip install -r requirements.txt
+python model.py
+```
+
+## 🧠 ML Workflow
+- Data preprocessing  
+- Encoding  
+- Train-test split  
+- Model training  
+- Accuracy evaluation  
